@@ -1,0 +1,1 @@
+Controllers are made for each route. This page will show how each controller is used.
