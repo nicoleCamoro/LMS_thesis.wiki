@@ -1,4 +1,0 @@
-* Controllers
-* Directives
-* Services
-* Routes
